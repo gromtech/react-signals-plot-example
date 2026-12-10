@@ -1,4 +1,2 @@
 /node_modules
-/lib/*.js
-/lib/*.html
-/lib/*.map
+/dist
